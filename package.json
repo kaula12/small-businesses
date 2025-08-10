@@ -1,0 +1,43 @@
+{
+  "name": "small-business-manager",
+  "version": "1.0.0",
+  "description": "All-in-One Small Business Manager for Kenya & Global Markets",
+  "main": "index.js",
+  "scripts": {
+    "mobile": "cd mobile && npm start",
+    "mobile:install": "cd mobile && npm install",
+    "mobile:android": "cd mobile && npm run android",
+    "mobile:ios": "cd mobile && npm run ios",
+    "mobile:web": "cd mobile && npm run web",
+    "shared:install": "cd shared && npm install",
+    "install-all": "npm install && npm run mobile:install && npm run shared:install",
+    "lint": "eslint . --ext .js,.jsx,.ts,.tsx",
+    "test": "jest",
+    "docs:serve": "cd docs && python -m http.server 8080"
+  },
+  "keywords": [
+    "small-business",
+    "pos",
+    "inventory",
+    "mpesa",
+    "kenya",
+    "react-native",
+    "expo",
+    "supabase"
+  ],
+  "author": "Marcus Kaula <kaulamarcus1@gmail.com>",
+  "license": "MIT",
+  "devDependencies": {
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "eslint": "^8.45.0",
+    "eslint-config-expo": "^7.0.0",
+    "jest": "^29.6.0",
+    "prettier": "^3.0.0"
+  },
+  "workspaces": [
+    "mobile",
+    "shared"
+  ]
+}
+
